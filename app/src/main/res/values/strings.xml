@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Soundcore סוללה</string>
+    <string name="widget_title">Soundcore</string>
+    <string name="connection_hint">פרטי מכשיר</string>
+    <string name="left">שמאל</string>
+    <string name="right">ימין</string>
+    <string name="case_box">קופסה</string>
+</resources>
